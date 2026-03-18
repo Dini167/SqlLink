@@ -1,0 +1,602 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "Y:\\Groups\\group_3\\\u05D3\u05D9\u05E0\u05D4 \u05D2\u05D9\u05E0\u05D6\u05D1\u05D5\u05E8\u05D2\\\u05DE\u05D1\u05D7\u05DF\\RealTimeAuction_Api\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1227EE0E-C00B-4702-B15C-59197F2DB987}|RealTimeAuction_Api\\RealTimeAuction_Api.csproj|y:\\groups\\group_3\\\u05D3\u05D9\u05E0\u05D4 \u05D2\u05D9\u05E0\u05D6\u05D1\u05D5\u05E8\u05D2\\\u05DE\u05D1\u05D7\u05DF\\realtimeauction_api\\realtimeauction_api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1227EE0E-C00B-4702-B15C-59197F2DB987}|RealTimeAuction_Api\\RealTimeAuction_Api.csproj|solutionrelative:realtimeauction_api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1227EE0E-C00B-4702-B15C-59197F2DB987}|RealTimeAuction_Api\\RealTimeAuction_Api.csproj|y:\\groups\\group_3\\\u05D3\u05D9\u05E0\u05D4 \u05D2\u05D9\u05E0\u05D6\u05D1\u05D5\u05E8\u05D2\\\u05DE\u05D1\u05D7\u05DF\\realtimeauction_api\\realtimeauction_api\\hubs\\auctionhub.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1227EE0E-C00B-4702-B15C-59197F2DB987}|RealTimeAuction_Api\\RealTimeAuction_Api.csproj|solutionrelative:realtimeauction_api\\hubs\\auctionhub.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1227EE0E-C00B-4702-B15C-59197F2DB987}|RealTimeAuction_Api\\RealTimeAuction_Api.csproj|y:\\groups\\group_3\\\u05D3\u05D9\u05E0\u05D4 \u05D2\u05D9\u05E0\u05D6\u05D1\u05D5\u05E8\u05D2\\\u05DE\u05D1\u05D7\u05DF\\realtimeauction_api\\realtimeauction_api\\data\\applicationdbcontextfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1227EE0E-C00B-4702-B15C-59197F2DB987}|RealTimeAuction_Api\\RealTimeAuction_Api.csproj|solutionrelative:realtimeauction_api\\data\\applicationdbcontextfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1227EE0E-C00B-4702-B15C-59197F2DB987}|RealTimeAuction_Api\\RealTimeAuction_Api.csproj|y:\\groups\\group_3\\\u05D3\u05D9\u05E0\u05D4 \u05D2\u05D9\u05E0\u05D6\u05D1\u05D5\u05E8\u05D2\\\u05DE\u05D1\u05D7\u05DF\\realtimeauction_api\\realtimeauction_api\\routes\\bidroutes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1227EE0E-C00B-4702-B15C-59197F2DB987}|RealTimeAuction_Api\\RealTimeAuction_Api.csproj|solutionrelative:realtimeauction_api\\routes\\bidroutes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1227EE0E-C00B-4702-B15C-59197F2DB987}|RealTimeAuction_Api\\RealTimeAuction_Api.csproj|y:\\groups\\group_3\\\u05D3\u05D9\u05E0\u05D4 \u05D2\u05D9\u05E0\u05D6\u05D1\u05D5\u05E8\u05D2\\\u05DE\u05D1\u05D7\u05DF\\realtimeauction_api\\realtimeauction_api\\routes\\userroutes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1227EE0E-C00B-4702-B15C-59197F2DB987}|RealTimeAuction_Api\\RealTimeAuction_Api.csproj|solutionrelative:realtimeauction_api\\routes\\userroutes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1227EE0E-C00B-4702-B15C-59197F2DB987}|RealTimeAuction_Api\\RealTimeAuction_Api.csproj|y:\\groups\\group_3\\\u05D3\u05D9\u05E0\u05D4 \u05D2\u05D9\u05E0\u05D6\u05D1\u05D5\u05E8\u05D2\\\u05DE\u05D1\u05D7\u05DF\\realtimeauction_api\\realtimeauction_api\\data\\configurations\\auctionconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1227EE0E-C00B-4702-B15C-59197F2DB987}|RealTimeAuction_Api\\RealTimeAuction_Api.csproj|solutionrelative:realtimeauction_api\\data\\configurations\\auctionconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1227EE0E-C00B-4702-B15C-59197F2DB987}|RealTimeAuction_Api\\RealTimeAuction_Api.csproj|y:\\groups\\group_3\\\u05D3\u05D9\u05E0\u05D4 \u05D2\u05D9\u05E0\u05D6\u05D1\u05D5\u05E8\u05D2\\\u05DE\u05D1\u05D7\u05DF\\realtimeauction_api\\realtimeauction_api\\services\\auctionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1227EE0E-C00B-4702-B15C-59197F2DB987}|RealTimeAuction_Api\\RealTimeAuction_Api.csproj|solutionrelative:realtimeauction_api\\services\\auctionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1227EE0E-C00B-4702-B15C-59197F2DB987}|RealTimeAuction_Api\\RealTimeAuction_Api.csproj|y:\\groups\\group_3\\\u05D3\u05D9\u05E0\u05D4 \u05D2\u05D9\u05E0\u05D6\u05D1\u05D5\u05E8\u05D2\\\u05DE\u05D1\u05D7\u05DF\\realtimeauction_api\\realtimeauction_api\\services\\auctionexpirybackgroundservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1227EE0E-C00B-4702-B15C-59197F2DB987}|RealTimeAuction_Api\\RealTimeAuction_Api.csproj|solutionrelative:realtimeauction_api\\services\\auctionexpirybackgroundservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1227EE0E-C00B-4702-B15C-59197F2DB987}|RealTimeAuction_Api\\RealTimeAuction_Api.csproj|y:\\groups\\group_3\\\u05D3\u05D9\u05E0\u05D4 \u05D2\u05D9\u05E0\u05D6\u05D1\u05D5\u05E8\u05D2\\\u05DE\u05D1\u05D7\u05DF\\realtimeauction_api\\realtimeauction_api\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1227EE0E-C00B-4702-B15C-59197F2DB987}|RealTimeAuction_Api\\RealTimeAuction_Api.csproj|solutionrelative:realtimeauction_api\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1227EE0E-C00B-4702-B15C-59197F2DB987}|RealTimeAuction_Api\\RealTimeAuction_Api.csproj|y:\\groups\\group_3\\\u05D3\u05D9\u05E0\u05D4 \u05D2\u05D9\u05E0\u05D6\u05D1\u05D5\u05E8\u05D2\\\u05DE\u05D1\u05D7\u05DF\\realtimeauction_api\\realtimeauction_api\\data\\configurations\\bidconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1227EE0E-C00B-4702-B15C-59197F2DB987}|RealTimeAuction_Api\\RealTimeAuction_Api.csproj|solutionrelative:realtimeauction_api\\data\\configurations\\bidconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1227EE0E-C00B-4702-B15C-59197F2DB987}|RealTimeAuction_Api\\RealTimeAuction_Api.csproj|y:\\groups\\group_3\\\u05D3\u05D9\u05E0\u05D4 \u05D2\u05D9\u05E0\u05D6\u05D1\u05D5\u05E8\u05D2\\\u05DE\u05D1\u05D7\u05DF\\realtimeauction_api\\realtimeauction_api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{1227EE0E-C00B-4702-B15C-59197F2DB987}|RealTimeAuction_Api\\RealTimeAuction_Api.csproj|solutionrelative:realtimeauction_api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1227EE0E-C00B-4702-B15C-59197F2DB987}|RealTimeAuction_Api\\RealTimeAuction_Api.csproj|y:\\groups\\group_3\\\u05D3\u05D9\u05E0\u05D4 \u05D2\u05D9\u05E0\u05D6\u05D1\u05D5\u05E8\u05D2\\\u05DE\u05D1\u05D7\u05DF\\realtimeauction_api\\realtimeauction_api\\routes\\auctionroutes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1227EE0E-C00B-4702-B15C-59197F2DB987}|RealTimeAuction_Api\\RealTimeAuction_Api.csproj|solutionrelative:realtimeauction_api\\routes\\auctionroutes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1227EE0E-C00B-4702-B15C-59197F2DB987}|RealTimeAuction_Api\\RealTimeAuction_Api.csproj|y:\\groups\\group_3\\\u05D3\u05D9\u05E0\u05D4 \u05D2\u05D9\u05E0\u05D6\u05D1\u05D5\u05E8\u05D2\\\u05DE\u05D1\u05D7\u05DF\\realtimeauction_api\\realtimeauction_api\\services\\bidservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1227EE0E-C00B-4702-B15C-59197F2DB987}|RealTimeAuction_Api\\RealTimeAuction_Api.csproj|solutionrelative:realtimeauction_api\\services\\bidservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1227EE0E-C00B-4702-B15C-59197F2DB987}|RealTimeAuction_Api\\RealTimeAuction_Api.csproj|y:\\groups\\group_3\\\u05D3\u05D9\u05E0\u05D4 \u05D2\u05D9\u05E0\u05D6\u05D1\u05D5\u05E8\u05D2\\\u05DE\u05D1\u05D7\u05DF\\realtimeauction_api\\realtimeauction_api\\services\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1227EE0E-C00B-4702-B15C-59197F2DB987}|RealTimeAuction_Api\\RealTimeAuction_Api.csproj|solutionrelative:realtimeauction_api\\services\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1227EE0E-C00B-4702-B15C-59197F2DB987}|RealTimeAuction_Api\\RealTimeAuction_Api.csproj|y:\\groups\\group_3\\\u05D3\u05D9\u05E0\u05D4 \u05D2\u05D9\u05E0\u05D6\u05D1\u05D5\u05E8\u05D2\\\u05DE\u05D1\u05D7\u05DF\\realtimeauction_api\\realtimeauction_api\\dtos\\requests\\createuserrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1227EE0E-C00B-4702-B15C-59197F2DB987}|RealTimeAuction_Api\\RealTimeAuction_Api.csproj|solutionrelative:realtimeauction_api\\dtos\\requests\\createuserrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1227EE0E-C00B-4702-B15C-59197F2DB987}|RealTimeAuction_Api\\RealTimeAuction_Api.csproj|y:\\groups\\group_3\\\u05D3\u05D9\u05E0\u05D4 \u05D2\u05D9\u05E0\u05D6\u05D1\u05D5\u05E8\u05D2\\\u05DE\u05D1\u05D7\u05DF\\realtimeauction_api\\realtimeauction_api\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1227EE0E-C00B-4702-B15C-59197F2DB987}|RealTimeAuction_Api\\RealTimeAuction_Api.csproj|solutionrelative:realtimeauction_api\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1227EE0E-C00B-4702-B15C-59197F2DB987}|RealTimeAuction_Api\\RealTimeAuction_Api.csproj|y:\\groups\\group_3\\\u05D3\u05D9\u05E0\u05D4 \u05D2\u05D9\u05E0\u05D6\u05D1\u05D5\u05E8\u05D2\\\u05DE\u05D1\u05D7\u05DF\\realtimeauction_api\\realtimeauction_api\\dtos\\responses\\userresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1227EE0E-C00B-4702-B15C-59197F2DB987}|RealTimeAuction_Api\\RealTimeAuction_Api.csproj|solutionrelative:realtimeauction_api\\dtos\\responses\\userresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1227EE0E-C00B-4702-B15C-59197F2DB987}|RealTimeAuction_Api\\RealTimeAuction_Api.csproj|y:\\groups\\group_3\\\u05D3\u05D9\u05E0\u05D4 \u05D2\u05D9\u05E0\u05D6\u05D1\u05D5\u05E8\u05D2\\\u05DE\u05D1\u05D7\u05DF\\realtimeauction_api\\realtimeauction_api\\interfaces\\services\\iauctionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1227EE0E-C00B-4702-B15C-59197F2DB987}|RealTimeAuction_Api\\RealTimeAuction_Api.csproj|solutionrelative:realtimeauction_api\\interfaces\\services\\iauctionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1227EE0E-C00B-4702-B15C-59197F2DB987}|RealTimeAuction_Api\\RealTimeAuction_Api.csproj|y:\\groups\\group_3\\\u05D3\u05D9\u05E0\u05D4 \u05D2\u05D9\u05E0\u05D6\u05D1\u05D5\u05E8\u05D2\\\u05DE\u05D1\u05D7\u05DF\\realtimeauction_api\\realtimeauction_api\\data\\repositories\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1227EE0E-C00B-4702-B15C-59197F2DB987}|RealTimeAuction_Api\\RealTimeAuction_Api.csproj|solutionrelative:realtimeauction_api\\data\\repositories\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1227EE0E-C00B-4702-B15C-59197F2DB987}|RealTimeAuction_Api\\RealTimeAuction_Api.csproj|y:\\groups\\group_3\\\u05D3\u05D9\u05E0\u05D4 \u05D2\u05D9\u05E0\u05D6\u05D1\u05D5\u05E8\u05D2\\\u05DE\u05D1\u05D7\u05DF\\realtimeauction_api\\realtimeauction_api\\data\\repositories\\bidrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1227EE0E-C00B-4702-B15C-59197F2DB987}|RealTimeAuction_Api\\RealTimeAuction_Api.csproj|solutionrelative:realtimeauction_api\\data\\repositories\\bidrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1227EE0E-C00B-4702-B15C-59197F2DB987}|RealTimeAuction_Api\\RealTimeAuction_Api.csproj|y:\\groups\\group_3\\\u05D3\u05D9\u05E0\u05D4 \u05D2\u05D9\u05E0\u05D6\u05D1\u05D5\u05E8\u05D2\\\u05DE\u05D1\u05D7\u05DF\\realtimeauction_api\\realtimeauction_api\\data\\repositories\\auctionrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1227EE0E-C00B-4702-B15C-59197F2DB987}|RealTimeAuction_Api\\RealTimeAuction_Api.csproj|solutionrelative:realtimeauction_api\\data\\repositories\\auctionrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1227EE0E-C00B-4702-B15C-59197F2DB987}|RealTimeAuction_Api\\RealTimeAuction_Api.csproj|y:\\groups\\group_3\\\u05D3\u05D9\u05E0\u05D4 \u05D2\u05D9\u05E0\u05D6\u05D1\u05D5\u05E8\u05D2\\\u05DE\u05D1\u05D7\u05DF\\realtimeauction_api\\realtimeauction_api\\models\\bid.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1227EE0E-C00B-4702-B15C-59197F2DB987}|RealTimeAuction_Api\\RealTimeAuction_Api.csproj|solutionrelative:realtimeauction_api\\models\\bid.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1227EE0E-C00B-4702-B15C-59197F2DB987}|RealTimeAuction_Api\\RealTimeAuction_Api.csproj|y:\\groups\\group_3\\\u05D3\u05D9\u05E0\u05D4 \u05D2\u05D9\u05E0\u05D6\u05D1\u05D5\u05E8\u05D2\\\u05DE\u05D1\u05D7\u05DF\\realtimeauction_api\\realtimeauction_api\\models\\auctionstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1227EE0E-C00B-4702-B15C-59197F2DB987}|RealTimeAuction_Api\\RealTimeAuction_Api.csproj|solutionrelative:realtimeauction_api\\models\\auctionstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1227EE0E-C00B-4702-B15C-59197F2DB987}|RealTimeAuction_Api\\RealTimeAuction_Api.csproj|y:\\groups\\group_3\\\u05D3\u05D9\u05E0\u05D4 \u05D2\u05D9\u05E0\u05D6\u05D1\u05D5\u05E8\u05D2\\\u05DE\u05D1\u05D7\u05DF\\realtimeauction_api\\realtimeauction_api\\models\\auction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1227EE0E-C00B-4702-B15C-59197F2DB987}|RealTimeAuction_Api\\RealTimeAuction_Api.csproj|solutionrelative:realtimeauction_api\\models\\auction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1227EE0E-C00B-4702-B15C-59197F2DB987}|RealTimeAuction_Api\\RealTimeAuction_Api.csproj|y:\\groups\\group_3\\\u05D3\u05D9\u05E0\u05D4 \u05D2\u05D9\u05E0\u05D6\u05D1\u05D5\u05E8\u05D2\\\u05DE\u05D1\u05D7\u05DF\\realtimeauction_api\\realtimeauction_api\\middleware\\requestloggingmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1227EE0E-C00B-4702-B15C-59197F2DB987}|RealTimeAuction_Api\\RealTimeAuction_Api.csproj|solutionrelative:realtimeauction_api\\middleware\\requestloggingmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1227EE0E-C00B-4702-B15C-59197F2DB987}|RealTimeAuction_Api\\RealTimeAuction_Api.csproj|y:\\groups\\group_3\\\u05D3\u05D9\u05E0\u05D4 \u05D2\u05D9\u05E0\u05D6\u05D1\u05D5\u05E8\u05D2\\\u05DE\u05D1\u05D7\u05DF\\realtimeauction_api\\realtimeauction_api\\interfaces\\services\\iuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1227EE0E-C00B-4702-B15C-59197F2DB987}|RealTimeAuction_Api\\RealTimeAuction_Api.csproj|solutionrelative:realtimeauction_api\\interfaces\\services\\iuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1227EE0E-C00B-4702-B15C-59197F2DB987}|RealTimeAuction_Api\\RealTimeAuction_Api.csproj|y:\\groups\\group_3\\\u05D3\u05D9\u05E0\u05D4 \u05D2\u05D9\u05E0\u05D6\u05D1\u05D5\u05E8\u05D2\\\u05DE\u05D1\u05D7\u05DF\\realtimeauction_api\\realtimeauction_api\\interfaces\\repositories\\iuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1227EE0E-C00B-4702-B15C-59197F2DB987}|RealTimeAuction_Api\\RealTimeAuction_Api.csproj|solutionrelative:realtimeauction_api\\interfaces\\repositories\\iuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1227EE0E-C00B-4702-B15C-59197F2DB987}|RealTimeAuction_Api\\RealTimeAuction_Api.csproj|y:\\groups\\group_3\\\u05D3\u05D9\u05E0\u05D4 \u05D2\u05D9\u05E0\u05D6\u05D1\u05D5\u05E8\u05D2\\\u05DE\u05D1\u05D7\u05DF\\realtimeauction_api\\realtimeauction_api\\interfaces\\repositories\\ibidrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1227EE0E-C00B-4702-B15C-59197F2DB987}|RealTimeAuction_Api\\RealTimeAuction_Api.csproj|solutionrelative:realtimeauction_api\\interfaces\\repositories\\ibidrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1227EE0E-C00B-4702-B15C-59197F2DB987}|RealTimeAuction_Api\\RealTimeAuction_Api.csproj|y:\\groups\\group_3\\\u05D3\u05D9\u05E0\u05D4 \u05D2\u05D9\u05E0\u05D6\u05D1\u05D5\u05E8\u05D2\\\u05DE\u05D1\u05D7\u05DF\\realtimeauction_api\\realtimeauction_api\\interfaces\\repositories\\iauctionrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1227EE0E-C00B-4702-B15C-59197F2DB987}|RealTimeAuction_Api\\RealTimeAuction_Api.csproj|solutionrelative:realtimeauction_api\\interfaces\\repositories\\iauctionrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1227EE0E-C00B-4702-B15C-59197F2DB987}|RealTimeAuction_Api\\RealTimeAuction_Api.csproj|y:\\groups\\group_3\\\u05D3\u05D9\u05E0\u05D4 \u05D2\u05D9\u05E0\u05D6\u05D1\u05D5\u05E8\u05D2\\\u05DE\u05D1\u05D7\u05DF\\realtimeauction_api\\realtimeauction_api\\interfaces\\services\\ibidservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1227EE0E-C00B-4702-B15C-59197F2DB987}|RealTimeAuction_Api\\RealTimeAuction_Api.csproj|solutionrelative:realtimeauction_api\\interfaces\\services\\ibidservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1227EE0E-C00B-4702-B15C-59197F2DB987}|RealTimeAuction_Api\\RealTimeAuction_Api.csproj|y:\\groups\\group_3\\\u05D3\u05D9\u05E0\u05D4 \u05D2\u05D9\u05E0\u05D6\u05D1\u05D5\u05E8\u05D2\\\u05DE\u05D1\u05D7\u05DF\\realtimeauction_api\\realtimeauction_api\\dtos\\responses\\bidresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1227EE0E-C00B-4702-B15C-59197F2DB987}|RealTimeAuction_Api\\RealTimeAuction_Api.csproj|solutionrelative:realtimeauction_api\\dtos\\responses\\bidresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1227EE0E-C00B-4702-B15C-59197F2DB987}|RealTimeAuction_Api\\RealTimeAuction_Api.csproj|y:\\groups\\group_3\\\u05D3\u05D9\u05E0\u05D4 \u05D2\u05D9\u05E0\u05D6\u05D1\u05D5\u05E8\u05D2\\\u05DE\u05D1\u05D7\u05DF\\realtimeauction_api\\realtimeauction_api\\dtos\\responses\\auctionresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1227EE0E-C00B-4702-B15C-59197F2DB987}|RealTimeAuction_Api\\RealTimeAuction_Api.csproj|solutionrelative:realtimeauction_api\\dtos\\responses\\auctionresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1227EE0E-C00B-4702-B15C-59197F2DB987}|RealTimeAuction_Api\\RealTimeAuction_Api.csproj|y:\\groups\\group_3\\\u05D3\u05D9\u05E0\u05D4 \u05D2\u05D9\u05E0\u05D6\u05D1\u05D5\u05E8\u05D2\\\u05DE\u05D1\u05D7\u05DF\\realtimeauction_api\\realtimeauction_api\\dtos\\requests\\placebidrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1227EE0E-C00B-4702-B15C-59197F2DB987}|RealTimeAuction_Api\\RealTimeAuction_Api.csproj|solutionrelative:realtimeauction_api\\dtos\\requests\\placebidrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1227EE0E-C00B-4702-B15C-59197F2DB987}|RealTimeAuction_Api\\RealTimeAuction_Api.csproj|y:\\groups\\group_3\\\u05D3\u05D9\u05E0\u05D4 \u05D2\u05D9\u05E0\u05D6\u05D1\u05D5\u05E8\u05D2\\\u05DE\u05D1\u05D7\u05DF\\realtimeauction_api\\realtimeauction_api\\dtos\\requests\\createauctionrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1227EE0E-C00B-4702-B15C-59197F2DB987}|RealTimeAuction_Api\\RealTimeAuction_Api.csproj|solutionrelative:realtimeauction_api\\dtos\\requests\\createauctionrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AuctionConfiguration.cs",
+              "DocumentMoniker": "Y:\\Groups\\group_3\\\u05D3\u05D9\u05E0\u05D4 \u05D2\u05D9\u05E0\u05D6\u05D1\u05D5\u05E8\u05D2\\\u05DE\u05D1\u05D7\u05DF\\RealTimeAuction_Api\\RealTimeAuction_Api\\Data\\Configurations\\AuctionConfiguration.cs",
+              "RelativeDocumentMoniker": "RealTimeAuction_Api\\Data\\Configurations\\AuctionConfiguration.cs",
+              "ToolTip": "Y:\\Groups\\group_3\\\u05D3\u05D9\u05E0\u05D4 \u05D2\u05D9\u05E0\u05D6\u05D1\u05D5\u05E8\u05D2\\\u05DE\u05D1\u05D7\u05DF\\RealTimeAuction_Api\\RealTimeAuction_Api\\Data\\Configurations\\AuctionConfiguration.cs",
+              "RelativeToolTip": "RealTimeAuction_Api\\Data\\Configurations\\AuctionConfiguration.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAB0AAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-18T11:10:56.666Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AuctionExpiryBackgroundService.cs",
+              "DocumentMoniker": "Y:\\Groups\\group_3\\\u05D3\u05D9\u05E0\u05D4 \u05D2\u05D9\u05E0\u05D6\u05D1\u05D5\u05E8\u05D2\\\u05DE\u05D1\u05D7\u05DF\\RealTimeAuction_Api\\RealTimeAuction_Api\\Services\\AuctionExpiryBackgroundService.cs",
+              "RelativeDocumentMoniker": "RealTimeAuction_Api\\Services\\AuctionExpiryBackgroundService.cs",
+              "ToolTip": "Y:\\Groups\\group_3\\\u05D3\u05D9\u05E0\u05D4 \u05D2\u05D9\u05E0\u05D6\u05D1\u05D5\u05E8\u05D2\\\u05DE\u05D1\u05D7\u05DF\\RealTimeAuction_Api\\RealTimeAuction_Api\\Services\\AuctionExpiryBackgroundService.cs",
+              "RelativeToolTip": "RealTimeAuction_Api\\Services\\AuctionExpiryBackgroundService.cs",
+              "ViewState": "AQIAABYAAAAAAAAAAAAowEIAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-18T10:33:52.747Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "Y:\\Groups\\group_3\\\u05D3\u05D9\u05E0\u05D4 \u05D2\u05D9\u05E0\u05D6\u05D1\u05D5\u05E8\u05D2\\\u05DE\u05D1\u05D7\u05DF\\RealTimeAuction_Api\\RealTimeAuction_Api\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "RealTimeAuction_Api\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "Y:\\Groups\\group_3\\\u05D3\u05D9\u05E0\u05D4 \u05D2\u05D9\u05E0\u05D6\u05D1\u05D5\u05E8\u05D2\\\u05DE\u05D1\u05D7\u05DF\\RealTimeAuction_Api\\RealTimeAuction_Api\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "RealTimeAuction_Api\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABYAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-18T09:43:31.566Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AuctionHub.cs",
+              "DocumentMoniker": "Y:\\Groups\\group_3\\\u05D3\u05D9\u05E0\u05D4 \u05D2\u05D9\u05E0\u05D6\u05D1\u05D5\u05E8\u05D2\\\u05DE\u05D1\u05D7\u05DF\\RealTimeAuction_Api\\RealTimeAuction_Api\\Hubs\\AuctionHub.cs",
+              "RelativeDocumentMoniker": "RealTimeAuction_Api\\Hubs\\AuctionHub.cs",
+              "ToolTip": "Y:\\Groups\\group_3\\\u05D3\u05D9\u05E0\u05D4 \u05D2\u05D9\u05E0\u05D6\u05D1\u05D5\u05E8\u05D2\\\u05DE\u05D1\u05D7\u05DF\\RealTimeAuction_Api\\RealTimeAuction_Api\\Hubs\\AuctionHub.cs",
+              "RelativeToolTip": "RealTimeAuction_Api\\Hubs\\AuctionHub.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAgAAABZAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-18T09:51:47.445Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "Y:\\Groups\\group_3\\\u05D3\u05D9\u05E0\u05D4 \u05D2\u05D9\u05E0\u05D6\u05D1\u05D5\u05E8\u05D2\\\u05DE\u05D1\u05D7\u05DF\\RealTimeAuction_Api\\RealTimeAuction_Api\\Program.cs",
+              "RelativeDocumentMoniker": "RealTimeAuction_Api\\Program.cs",
+              "ToolTip": "Y:\\Groups\\group_3\\\u05D3\u05D9\u05E0\u05D4 \u05D2\u05D9\u05E0\u05D6\u05D1\u05D5\u05E8\u05D2\\\u05DE\u05D1\u05D7\u05DF\\RealTimeAuction_Api\\RealTimeAuction_Api\\Program.cs",
+              "RelativeToolTip": "RealTimeAuction_Api\\Program.cs",
+              "ViewState": "AQIAABsAAAAAAAAAAAAAADMAAAAoAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-18T08:58:30.198Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AuctionService.cs",
+              "DocumentMoniker": "Y:\\Groups\\group_3\\\u05D3\u05D9\u05E0\u05D4 \u05D2\u05D9\u05E0\u05D6\u05D1\u05D5\u05E8\u05D2\\\u05DE\u05D1\u05D7\u05DF\\RealTimeAuction_Api\\RealTimeAuction_Api\\Services\\AuctionService.cs",
+              "RelativeDocumentMoniker": "RealTimeAuction_Api\\Services\\AuctionService.cs",
+              "ToolTip": "Y:\\Groups\\group_3\\\u05D3\u05D9\u05E0\u05D4 \u05D2\u05D9\u05E0\u05D6\u05D1\u05D5\u05E8\u05D2\\\u05DE\u05D1\u05D7\u05DF\\RealTimeAuction_Api\\RealTimeAuction_Api\\Services\\AuctionService.cs",
+              "RelativeToolTip": "RealTimeAuction_Api\\Services\\AuctionService.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAFgAAABVAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-18T09:25:10.614Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "UserRoutes.cs",
+              "DocumentMoniker": "Y:\\Groups\\group_3\\\u05D3\u05D9\u05E0\u05D4 \u05D2\u05D9\u05E0\u05D6\u05D1\u05D5\u05E8\u05D2\\\u05DE\u05D1\u05D7\u05DF\\RealTimeAuction_Api\\RealTimeAuction_Api\\Routes\\UserRoutes.cs",
+              "RelativeDocumentMoniker": "RealTimeAuction_Api\\Routes\\UserRoutes.cs",
+              "ToolTip": "Y:\\Groups\\group_3\\\u05D3\u05D9\u05E0\u05D4 \u05D2\u05D9\u05E0\u05D6\u05D1\u05D5\u05E8\u05D2\\\u05DE\u05D1\u05D7\u05DF\\RealTimeAuction_Api\\RealTimeAuction_Api\\Routes\\UserRoutes.cs",
+              "RelativeToolTip": "RealTimeAuction_Api\\Routes\\UserRoutes.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAACAAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-18T10:38:21.834Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "BidRoutes.cs",
+              "DocumentMoniker": "Y:\\Groups\\group_3\\\u05D3\u05D9\u05E0\u05D4 \u05D2\u05D9\u05E0\u05D6\u05D1\u05D5\u05E8\u05D2\\\u05DE\u05D1\u05D7\u05DF\\RealTimeAuction_Api\\RealTimeAuction_Api\\Routes\\BidRoutes.cs",
+              "RelativeDocumentMoniker": "RealTimeAuction_Api\\Routes\\BidRoutes.cs",
+              "ToolTip": "Y:\\Groups\\group_3\\\u05D3\u05D9\u05E0\u05D4 \u05D2\u05D9\u05E0\u05D6\u05D1\u05D5\u05E8\u05D2\\\u05DE\u05D1\u05D7\u05DF\\RealTimeAuction_Api\\RealTimeAuction_Api\\Routes\\BidRoutes.cs",
+              "RelativeToolTip": "RealTimeAuction_Api\\Routes\\BidRoutes.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAACAAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-18T10:38:19.203Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ApplicationDbContextFactory.cs",
+              "DocumentMoniker": "Y:\\Groups\\group_3\\\u05D3\u05D9\u05E0\u05D4 \u05D2\u05D9\u05E0\u05D6\u05D1\u05D5\u05E8\u05D2\\\u05DE\u05D1\u05D7\u05DF\\RealTimeAuction_Api\\RealTimeAuction_Api\\Data\\ApplicationDbContextFactory.cs",
+              "RelativeDocumentMoniker": "RealTimeAuction_Api\\Data\\ApplicationDbContextFactory.cs",
+              "ToolTip": "Y:\\Groups\\group_3\\\u05D3\u05D9\u05E0\u05D4 \u05D2\u05D9\u05E0\u05D6\u05D1\u05D5\u05E8\u05D2\\\u05DE\u05D1\u05D7\u05DF\\RealTimeAuction_Api\\RealTimeAuction_Api\\Data\\ApplicationDbContextFactory.cs",
+              "RelativeToolTip": "RealTimeAuction_Api\\Data\\ApplicationDbContextFactory.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA4AAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-18T10:55:28.719Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "BidConfiguration.cs",
+              "DocumentMoniker": "Y:\\Groups\\group_3\\\u05D3\u05D9\u05E0\u05D4 \u05D2\u05D9\u05E0\u05D6\u05D1\u05D5\u05E8\u05D2\\\u05DE\u05D1\u05D7\u05DF\\RealTimeAuction_Api\\RealTimeAuction_Api\\Data\\Configurations\\BidConfiguration.cs",
+              "RelativeDocumentMoniker": "RealTimeAuction_Api\\Data\\Configurations\\BidConfiguration.cs",
+              "ToolTip": "Y:\\Groups\\group_3\\\u05D3\u05D9\u05E0\u05D4 \u05D2\u05D9\u05E0\u05D6\u05D1\u05D5\u05E8\u05D2\\\u05DE\u05D1\u05D7\u05DF\\RealTimeAuction_Api\\RealTimeAuction_Api\\Data\\Configurations\\BidConfiguration.cs",
+              "RelativeToolTip": "RealTimeAuction_Api\\Data\\Configurations\\BidConfiguration.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA8AAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-18T11:11:09.989Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "User.cs",
+              "DocumentMoniker": "Y:\\Groups\\group_3\\\u05D3\u05D9\u05E0\u05D4 \u05D2\u05D9\u05E0\u05D6\u05D1\u05D5\u05E8\u05D2\\\u05DE\u05D1\u05D7\u05DF\\RealTimeAuction_Api\\RealTimeAuction_Api\\Models\\User.cs",
+              "RelativeDocumentMoniker": "RealTimeAuction_Api\\Models\\User.cs",
+              "ToolTip": "Y:\\Groups\\group_3\\\u05D3\u05D9\u05E0\u05D4 \u05D2\u05D9\u05E0\u05D6\u05D1\u05D5\u05E8\u05D2\\\u05DE\u05D1\u05D7\u05DF\\RealTimeAuction_Api\\RealTimeAuction_Api\\Models\\User.cs",
+              "RelativeToolTip": "RealTimeAuction_Api\\Models\\User.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAgAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-18T09:05:33.668Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "AuctionRoutes.cs",
+              "DocumentMoniker": "Y:\\Groups\\group_3\\\u05D3\u05D9\u05E0\u05D4 \u05D2\u05D9\u05E0\u05D6\u05D1\u05D5\u05E8\u05D2\\\u05DE\u05D1\u05D7\u05DF\\RealTimeAuction_Api\\RealTimeAuction_Api\\Routes\\AuctionRoutes.cs",
+              "RelativeDocumentMoniker": "RealTimeAuction_Api\\Routes\\AuctionRoutes.cs",
+              "ToolTip": "Y:\\Groups\\group_3\\\u05D3\u05D9\u05E0\u05D4 \u05D2\u05D9\u05E0\u05D6\u05D1\u05D5\u05E8\u05D2\\\u05DE\u05D1\u05D7\u05DF\\RealTimeAuction_Api\\RealTimeAuction_Api\\Routes\\AuctionRoutes.cs",
+              "RelativeToolTip": "RealTimeAuction_Api\\Routes\\AuctionRoutes.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAACAAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-18T10:06:04.041Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "UserService.cs",
+              "DocumentMoniker": "Y:\\Groups\\group_3\\\u05D3\u05D9\u05E0\u05D4 \u05D2\u05D9\u05E0\u05D6\u05D1\u05D5\u05E8\u05D2\\\u05DE\u05D1\u05D7\u05DF\\RealTimeAuction_Api\\RealTimeAuction_Api\\Services\\UserService.cs",
+              "RelativeDocumentMoniker": "RealTimeAuction_Api\\Services\\UserService.cs",
+              "ToolTip": "Y:\\Groups\\group_3\\\u05D3\u05D9\u05E0\u05D4 \u05D2\u05D9\u05E0\u05D6\u05D1\u05D5\u05E8\u05D2\\\u05DE\u05D1\u05D7\u05DF\\RealTimeAuction_Api\\RealTimeAuction_Api\\Services\\UserService.cs",
+              "RelativeToolTip": "RealTimeAuction_Api\\Services\\UserService.cs",
+              "ViewState": "AQIAABgAAAAAAAAAAAAowC0AAAACAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-18T10:21:35.521Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "Y:\\Groups\\group_3\\\u05D3\u05D9\u05E0\u05D4 \u05D2\u05D9\u05E0\u05D6\u05D1\u05D5\u05E8\u05D2\\\u05DE\u05D1\u05D7\u05DF\\RealTimeAuction_Api\\RealTimeAuction_Api\\appsettings.json",
+              "RelativeDocumentMoniker": "RealTimeAuction_Api\\appsettings.json",
+              "ToolTip": "Y:\\Groups\\group_3\\\u05D3\u05D9\u05E0\u05D4 \u05D2\u05D9\u05E0\u05D6\u05D1\u05D5\u05E8\u05D2\\\u05DE\u05D1\u05D7\u05DF\\RealTimeAuction_Api\\RealTimeAuction_Api\\appsettings.json",
+              "RelativeToolTip": "RealTimeAuction_Api\\appsettings.json",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAsAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-03-18T10:42:00.27Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "UserRepository.cs",
+              "DocumentMoniker": "Y:\\Groups\\group_3\\\u05D3\u05D9\u05E0\u05D4 \u05D2\u05D9\u05E0\u05D6\u05D1\u05D5\u05E8\u05D2\\\u05DE\u05D1\u05D7\u05DF\\RealTimeAuction_Api\\RealTimeAuction_Api\\Data\\Repositories\\UserRepository.cs",
+              "RelativeDocumentMoniker": "RealTimeAuction_Api\\Data\\Repositories\\UserRepository.cs",
+              "ToolTip": "Y:\\Groups\\group_3\\\u05D3\u05D9\u05E0\u05D4 \u05D2\u05D9\u05E0\u05D6\u05D1\u05D5\u05E8\u05D2\\\u05DE\u05D1\u05D7\u05DF\\RealTimeAuction_Api\\RealTimeAuction_Api\\Data\\Repositories\\UserRepository.cs",
+              "RelativeToolTip": "RealTimeAuction_Api\\Data\\Repositories\\UserRepository.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAsAAAAFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-18T09:37:21.283Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "IAuctionService.cs",
+              "DocumentMoniker": "Y:\\Groups\\group_3\\\u05D3\u05D9\u05E0\u05D4 \u05D2\u05D9\u05E0\u05D6\u05D1\u05D5\u05E8\u05D2\\\u05DE\u05D1\u05D7\u05DF\\RealTimeAuction_Api\\RealTimeAuction_Api\\Interfaces\\Services\\IAuctionService.cs",
+              "RelativeDocumentMoniker": "RealTimeAuction_Api\\Interfaces\\Services\\IAuctionService.cs",
+              "ToolTip": "Y:\\Groups\\group_3\\\u05D3\u05D9\u05E0\u05D4 \u05D2\u05D9\u05E0\u05D6\u05D1\u05D5\u05E8\u05D2\\\u05DE\u05D1\u05D7\u05DF\\RealTimeAuction_Api\\RealTimeAuction_Api\\Interfaces\\Services\\IAuctionService.cs",
+              "RelativeToolTip": "RealTimeAuction_Api\\Interfaces\\Services\\IAuctionService.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-18T09:19:30.344Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "UserResponseDto.cs",
+              "DocumentMoniker": "Y:\\Groups\\group_3\\\u05D3\u05D9\u05E0\u05D4 \u05D2\u05D9\u05E0\u05D6\u05D1\u05D5\u05E8\u05D2\\\u05DE\u05D1\u05D7\u05DF\\RealTimeAuction_Api\\RealTimeAuction_Api\\DTOs\\Responses\\UserResponseDto.cs",
+              "RelativeDocumentMoniker": "RealTimeAuction_Api\\DTOs\\Responses\\UserResponseDto.cs",
+              "ToolTip": "Y:\\Groups\\group_3\\\u05D3\u05D9\u05E0\u05D4 \u05D2\u05D9\u05E0\u05D6\u05D1\u05D5\u05E8\u05D2\\\u05DE\u05D1\u05D7\u05DF\\RealTimeAuction_Api\\RealTimeAuction_Api\\DTOs\\Responses\\UserResponseDto.cs",
+              "RelativeToolTip": "RealTimeAuction_Api\\DTOs\\Responses\\UserResponseDto.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAcAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-18T09:15:30.882Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "BidService.cs",
+              "DocumentMoniker": "Y:\\Groups\\group_3\\\u05D3\u05D9\u05E0\u05D4 \u05D2\u05D9\u05E0\u05D6\u05D1\u05D5\u05E8\u05D2\\\u05DE\u05D1\u05D7\u05DF\\RealTimeAuction_Api\\RealTimeAuction_Api\\Services\\BidService.cs",
+              "RelativeDocumentMoniker": "RealTimeAuction_Api\\Services\\BidService.cs",
+              "ToolTip": "Y:\\Groups\\group_3\\\u05D3\u05D9\u05E0\u05D4 \u05D2\u05D9\u05E0\u05D6\u05D1\u05D5\u05E8\u05D2\\\u05DE\u05D1\u05D7\u05DF\\RealTimeAuction_Api\\RealTimeAuction_Api\\Services\\BidService.cs",
+              "RelativeToolTip": "RealTimeAuction_Api\\Services\\BidService.cs",
+              "ViewState": "AQIAADgAAAAAAAAAAAAowGQAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-18T09:35:15.598Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "BidRepository.cs",
+              "DocumentMoniker": "Y:\\Groups\\group_3\\\u05D3\u05D9\u05E0\u05D4 \u05D2\u05D9\u05E0\u05D6\u05D1\u05D5\u05E8\u05D2\\\u05DE\u05D1\u05D7\u05DF\\RealTimeAuction_Api\\RealTimeAuction_Api\\Data\\Repositories\\BidRepository.cs",
+              "RelativeDocumentMoniker": "RealTimeAuction_Api\\Data\\Repositories\\BidRepository.cs",
+              "ToolTip": "Y:\\Groups\\group_3\\\u05D3\u05D9\u05E0\u05D4 \u05D2\u05D9\u05E0\u05D6\u05D1\u05D5\u05E8\u05D2\\\u05DE\u05D1\u05D7\u05DF\\RealTimeAuction_Api\\RealTimeAuction_Api\\Data\\Repositories\\BidRepository.cs",
+              "RelativeToolTip": "RealTimeAuction_Api\\Data\\Repositories\\BidRepository.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAwCUAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-18T09:37:12.198Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "CreateUserRequestDto.cs",
+              "DocumentMoniker": "Y:\\Groups\\group_3\\\u05D3\u05D9\u05E0\u05D4 \u05D2\u05D9\u05E0\u05D6\u05D1\u05D5\u05E8\u05D2\\\u05DE\u05D1\u05D7\u05DF\\RealTimeAuction_Api\\RealTimeAuction_Api\\DTOs\\Requests\\CreateUserRequestDto.cs",
+              "RelativeDocumentMoniker": "RealTimeAuction_Api\\DTOs\\Requests\\CreateUserRequestDto.cs",
+              "ToolTip": "Y:\\Groups\\group_3\\\u05D3\u05D9\u05E0\u05D4 \u05D2\u05D9\u05E0\u05D6\u05D1\u05D5\u05E8\u05D2\\\u05DE\u05D1\u05D7\u05DF\\RealTimeAuction_Api\\RealTimeAuction_Api\\DTOs\\Requests\\CreateUserRequestDto.cs",
+              "RelativeToolTip": "RealTimeAuction_Api\\DTOs\\Requests\\CreateUserRequestDto.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAYAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-18T09:14:56.167Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Bid.cs",
+              "DocumentMoniker": "Y:\\Groups\\group_3\\\u05D3\u05D9\u05E0\u05D4 \u05D2\u05D9\u05E0\u05D6\u05D1\u05D5\u05E8\u05D2\\\u05DE\u05D1\u05D7\u05DF\\RealTimeAuction_Api\\RealTimeAuction_Api\\Models\\Bid.cs",
+              "RelativeDocumentMoniker": "RealTimeAuction_Api\\Models\\Bid.cs",
+              "ToolTip": "Y:\\Groups\\group_3\\\u05D3\u05D9\u05E0\u05D4 \u05D2\u05D9\u05E0\u05D6\u05D1\u05D5\u05E8\u05D2\\\u05DE\u05D1\u05D7\u05DF\\RealTimeAuction_Api\\RealTimeAuction_Api\\Models\\Bid.cs",
+              "RelativeToolTip": "RealTimeAuction_Api\\Models\\Bid.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABEAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-18T09:05:20.103Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "AuctionStatus.cs",
+              "DocumentMoniker": "Y:\\Groups\\group_3\\\u05D3\u05D9\u05E0\u05D4 \u05D2\u05D9\u05E0\u05D6\u05D1\u05D5\u05E8\u05D2\\\u05DE\u05D1\u05D7\u05DF\\RealTimeAuction_Api\\RealTimeAuction_Api\\Models\\AuctionStatus.cs",
+              "RelativeDocumentMoniker": "RealTimeAuction_Api\\Models\\AuctionStatus.cs",
+              "ToolTip": "Y:\\Groups\\group_3\\\u05D3\u05D9\u05E0\u05D4 \u05D2\u05D9\u05E0\u05D6\u05D1\u05D5\u05E8\u05D2\\\u05DE\u05D1\u05D7\u05DF\\RealTimeAuction_Api\\RealTimeAuction_Api\\Models\\AuctionStatus.cs",
+              "RelativeToolTip": "RealTimeAuction_Api\\Models\\AuctionStatus.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAcAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-18T09:07:22.193Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Auction.cs",
+              "DocumentMoniker": "Y:\\Groups\\group_3\\\u05D3\u05D9\u05E0\u05D4 \u05D2\u05D9\u05E0\u05D6\u05D1\u05D5\u05E8\u05D2\\\u05DE\u05D1\u05D7\u05DF\\RealTimeAuction_Api\\RealTimeAuction_Api\\Models\\Auction.cs",
+              "RelativeDocumentMoniker": "RealTimeAuction_Api\\Models\\Auction.cs",
+              "ToolTip": "Y:\\Groups\\group_3\\\u05D3\u05D9\u05E0\u05D4 \u05D2\u05D9\u05E0\u05D6\u05D1\u05D5\u05E8\u05D2\\\u05DE\u05D1\u05D7\u05DF\\RealTimeAuction_Api\\RealTimeAuction_Api\\Models\\Auction.cs",
+              "RelativeToolTip": "RealTimeAuction_Api\\Models\\Auction.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABcAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-18T09:05:16.204Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "AuctionRepository.cs",
+              "DocumentMoniker": "Y:\\Groups\\group_3\\\u05D3\u05D9\u05E0\u05D4 \u05D2\u05D9\u05E0\u05D6\u05D1\u05D5\u05E8\u05D2\\\u05DE\u05D1\u05D7\u05DF\\RealTimeAuction_Api\\RealTimeAuction_Api\\Data\\Repositories\\AuctionRepository.cs",
+              "RelativeDocumentMoniker": "RealTimeAuction_Api\\Data\\Repositories\\AuctionRepository.cs",
+              "ToolTip": "Y:\\Groups\\group_3\\\u05D3\u05D9\u05E0\u05D4 \u05D2\u05D9\u05E0\u05D6\u05D1\u05D5\u05E8\u05D2\\\u05DE\u05D1\u05D7\u05DF\\RealTimeAuction_Api\\RealTimeAuction_Api\\Data\\Repositories\\AuctionRepository.cs",
+              "RelativeToolTip": "RealTimeAuction_Api\\Data\\Repositories\\AuctionRepository.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA0AAAAFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-18T09:27:10.564Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "RequestLoggingMiddleware.cs",
+              "DocumentMoniker": "Y:\\Groups\\group_3\\\u05D3\u05D9\u05E0\u05D4 \u05D2\u05D9\u05E0\u05D6\u05D1\u05D5\u05E8\u05D2\\\u05DE\u05D1\u05D7\u05DF\\RealTimeAuction_Api\\RealTimeAuction_Api\\Middleware\\RequestLoggingMiddleware.cs",
+              "RelativeDocumentMoniker": "RealTimeAuction_Api\\Middleware\\RequestLoggingMiddleware.cs",
+              "ToolTip": "Y:\\Groups\\group_3\\\u05D3\u05D9\u05E0\u05D4 \u05D2\u05D9\u05E0\u05D6\u05D1\u05D5\u05E8\u05D2\\\u05DE\u05D1\u05D7\u05DF\\RealTimeAuction_Api\\RealTimeAuction_Api\\Middleware\\RequestLoggingMiddleware.cs",
+              "RelativeToolTip": "RealTimeAuction_Api\\Middleware\\RequestLoggingMiddleware.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABwAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-18T09:49:58.507Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "IUserRepository.cs",
+              "DocumentMoniker": "Y:\\Groups\\group_3\\\u05D3\u05D9\u05E0\u05D4 \u05D2\u05D9\u05E0\u05D6\u05D1\u05D5\u05E8\u05D2\\\u05DE\u05D1\u05D7\u05DF\\RealTimeAuction_Api\\RealTimeAuction_Api\\Interfaces\\Repositories\\IUserRepository.cs",
+              "RelativeDocumentMoniker": "RealTimeAuction_Api\\Interfaces\\Repositories\\IUserRepository.cs",
+              "ToolTip": "Y:\\Groups\\group_3\\\u05D3\u05D9\u05E0\u05D4 \u05D2\u05D9\u05E0\u05D6\u05D1\u05D5\u05E8\u05D2\\\u05DE\u05D1\u05D7\u05DF\\RealTimeAuction_Api\\RealTimeAuction_Api\\Interfaces\\Repositories\\IUserRepository.cs",
+              "RelativeToolTip": "RealTimeAuction_Api\\Interfaces\\Repositories\\IUserRepository.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA0AAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-18T09:21:52.582Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "IBidRepository.cs",
+              "DocumentMoniker": "Y:\\Groups\\group_3\\\u05D3\u05D9\u05E0\u05D4 \u05D2\u05D9\u05E0\u05D6\u05D1\u05D5\u05E8\u05D2\\\u05DE\u05D1\u05D7\u05DF\\RealTimeAuction_Api\\RealTimeAuction_Api\\Interfaces\\Repositories\\IBidRepository.cs",
+              "RelativeDocumentMoniker": "RealTimeAuction_Api\\Interfaces\\Repositories\\IBidRepository.cs",
+              "ToolTip": "Y:\\Groups\\group_3\\\u05D3\u05D9\u05E0\u05D4 \u05D2\u05D9\u05E0\u05D6\u05D1\u05D5\u05E8\u05D2\\\u05DE\u05D1\u05D7\u05DF\\RealTimeAuction_Api\\RealTimeAuction_Api\\Interfaces\\Repositories\\IBidRepository.cs",
+              "RelativeToolTip": "RealTimeAuction_Api\\Interfaces\\Repositories\\IBidRepository.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA0AAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-18T09:21:43.386Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "IAuctionRepository.cs",
+              "DocumentMoniker": "Y:\\Groups\\group_3\\\u05D3\u05D9\u05E0\u05D4 \u05D2\u05D9\u05E0\u05D6\u05D1\u05D5\u05E8\u05D2\\\u05DE\u05D1\u05D7\u05DF\\RealTimeAuction_Api\\RealTimeAuction_Api\\Interfaces\\Repositories\\IAuctionRepository.cs",
+              "RelativeDocumentMoniker": "RealTimeAuction_Api\\Interfaces\\Repositories\\IAuctionRepository.cs",
+              "ToolTip": "Y:\\Groups\\group_3\\\u05D3\u05D9\u05E0\u05D4 \u05D2\u05D9\u05E0\u05D6\u05D1\u05D5\u05E8\u05D2\\\u05DE\u05D1\u05D7\u05DF\\RealTimeAuction_Api\\RealTimeAuction_Api\\Interfaces\\Repositories\\IAuctionRepository.cs",
+              "RelativeToolTip": "RealTimeAuction_Api\\Interfaces\\Repositories\\IAuctionRepository.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABEAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-18T09:21:31.615Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "IUserService.cs",
+              "DocumentMoniker": "Y:\\Groups\\group_3\\\u05D3\u05D9\u05E0\u05D4 \u05D2\u05D9\u05E0\u05D6\u05D1\u05D5\u05E8\u05D2\\\u05DE\u05D1\u05D7\u05DF\\RealTimeAuction_Api\\RealTimeAuction_Api\\Interfaces\\Services\\IUserService.cs",
+              "RelativeDocumentMoniker": "RealTimeAuction_Api\\Interfaces\\Services\\IUserService.cs",
+              "ToolTip": "Y:\\Groups\\group_3\\\u05D3\u05D9\u05E0\u05D4 \u05D2\u05D9\u05E0\u05D6\u05D1\u05D5\u05E8\u05D2\\\u05DE\u05D1\u05D7\u05DF\\RealTimeAuction_Api\\RealTimeAuction_Api\\Interfaces\\Services\\IUserService.cs",
+              "RelativeToolTip": "RealTimeAuction_Api\\Interfaces\\Services\\IUserService.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAwAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-18T09:20:06.671Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "IBidService.cs",
+              "DocumentMoniker": "Y:\\Groups\\group_3\\\u05D3\u05D9\u05E0\u05D4 \u05D2\u05D9\u05E0\u05D6\u05D1\u05D5\u05E8\u05D2\\\u05DE\u05D1\u05D7\u05DF\\RealTimeAuction_Api\\RealTimeAuction_Api\\Interfaces\\Services\\IBidService.cs",
+              "RelativeDocumentMoniker": "RealTimeAuction_Api\\Interfaces\\Services\\IBidService.cs",
+              "ToolTip": "Y:\\Groups\\group_3\\\u05D3\u05D9\u05E0\u05D4 \u05D2\u05D9\u05E0\u05D6\u05D1\u05D5\u05E8\u05D2\\\u05DE\u05D1\u05D7\u05DF\\RealTimeAuction_Api\\RealTimeAuction_Api\\Interfaces\\Services\\IBidService.cs",
+              "RelativeToolTip": "RealTimeAuction_Api\\Interfaces\\Services\\IBidService.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAoAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-18T09:20:03.04Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "BidResponseDto.cs",
+              "DocumentMoniker": "Y:\\Groups\\group_3\\\u05D3\u05D9\u05E0\u05D4 \u05D2\u05D9\u05E0\u05D6\u05D1\u05D5\u05E8\u05D2\\\u05DE\u05D1\u05D7\u05DF\\RealTimeAuction_Api\\RealTimeAuction_Api\\DTOs\\Responses\\BidResponseDto.cs",
+              "RelativeDocumentMoniker": "RealTimeAuction_Api\\DTOs\\Responses\\BidResponseDto.cs",
+              "ToolTip": "Y:\\Groups\\group_3\\\u05D3\u05D9\u05E0\u05D4 \u05D2\u05D9\u05E0\u05D6\u05D1\u05D5\u05E8\u05D2\\\u05DE\u05D1\u05D7\u05DF\\RealTimeAuction_Api\\RealTimeAuction_Api\\DTOs\\Responses\\BidResponseDto.cs",
+              "RelativeToolTip": "RealTimeAuction_Api\\DTOs\\Responses\\BidResponseDto.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA0AAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-18T09:15:27.87Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "AuctionResponseDto.cs",
+              "DocumentMoniker": "Y:\\Groups\\group_3\\\u05D3\u05D9\u05E0\u05D4 \u05D2\u05D9\u05E0\u05D6\u05D1\u05D5\u05E8\u05D2\\\u05DE\u05D1\u05D7\u05DF\\RealTimeAuction_Api\\RealTimeAuction_Api\\DTOs\\Responses\\AuctionResponseDto.cs",
+              "RelativeDocumentMoniker": "RealTimeAuction_Api\\DTOs\\Responses\\AuctionResponseDto.cs",
+              "ToolTip": "Y:\\Groups\\group_3\\\u05D3\u05D9\u05E0\u05D4 \u05D2\u05D9\u05E0\u05D6\u05D1\u05D5\u05E8\u05D2\\\u05DE\u05D1\u05D7\u05DF\\RealTimeAuction_Api\\RealTimeAuction_Api\\DTOs\\Responses\\AuctionResponseDto.cs",
+              "RelativeToolTip": "RealTimeAuction_Api\\DTOs\\Responses\\AuctionResponseDto.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABMAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-18T09:15:13.053Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "PlaceBidRequestDto.cs",
+              "DocumentMoniker": "Y:\\Groups\\group_3\\\u05D3\u05D9\u05E0\u05D4 \u05D2\u05D9\u05E0\u05D6\u05D1\u05D5\u05E8\u05D2\\\u05DE\u05D1\u05D7\u05DF\\RealTimeAuction_Api\\RealTimeAuction_Api\\DTOs\\Requests\\PlaceBidRequestDto.cs",
+              "RelativeDocumentMoniker": "RealTimeAuction_Api\\DTOs\\Requests\\PlaceBidRequestDto.cs",
+              "ToolTip": "Y:\\Groups\\group_3\\\u05D3\u05D9\u05E0\u05D4 \u05D2\u05D9\u05E0\u05D6\u05D1\u05D5\u05E8\u05D2\\\u05DE\u05D1\u05D7\u05DF\\RealTimeAuction_Api\\RealTimeAuction_Api\\DTOs\\Requests\\PlaceBidRequestDto.cs",
+              "RelativeToolTip": "RealTimeAuction_Api\\DTOs\\Requests\\PlaceBidRequestDto.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAcAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-18T09:14:44.473Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "CreateAuctionRequestDto.cs",
+              "DocumentMoniker": "Y:\\Groups\\group_3\\\u05D3\u05D9\u05E0\u05D4 \u05D2\u05D9\u05E0\u05D6\u05D1\u05D5\u05E8\u05D2\\\u05DE\u05D1\u05D7\u05DF\\RealTimeAuction_Api\\RealTimeAuction_Api\\DTOs\\Requests\\CreateAuctionRequestDto.cs",
+              "RelativeDocumentMoniker": "RealTimeAuction_Api\\DTOs\\Requests\\CreateAuctionRequestDto.cs",
+              "ToolTip": "Y:\\Groups\\group_3\\\u05D3\u05D9\u05E0\u05D4 \u05D2\u05D9\u05E0\u05D6\u05D1\u05D5\u05E8\u05D2\\\u05DE\u05D1\u05D7\u05DF\\RealTimeAuction_Api\\RealTimeAuction_Api\\DTOs\\Requests\\CreateAuctionRequestDto.cs",
+              "RelativeToolTip": "RealTimeAuction_Api\\DTOs\\Requests\\CreateAuctionRequestDto.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAsAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-18T09:10:51.764Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
